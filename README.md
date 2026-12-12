@@ -26,7 +26,7 @@ I'm passionate about leveraging analytics for public health and social impact.<b
  - 🌱 Currently learning: SQL, Python, Snowflake, dbt, ETL, and Tableau<br>
  - 💪 My soft skills and strengths include learning, discipline, futuristic thinking, consistency, focus, and empathy<br>
  - 🎓 *Turing School of Software & Design* | *Kent State University* <br>
- - ⚡ Certifications: <a href='https://www.credly.com/badges/a3dae618-e9aa-4c14-98ae-4bbf24e2b3c0/public_url'>AWS, Cloud Practitioner</a>, <a href='https://www.credly.com/badges/6cac6903-d94c-497e-b4e1-d5d957371b4a/public_url'>Google, UX Design</a>, <a href='https://academy.claude.com/verify/3ce068020890149f935d7c890d0daab4'>Anthropic, AI Fluency: Framework and foundations</a> 
+ - ⚡ Certifications: <a href='https://www.credly.com/badges/a3dae618-e9aa-4c14-98ae-4bbf24e2b3c0/public_url'>AWS, Cloud Practitioner</a>, <a href='https://www.credly.com/badges/6cac6903-d94c-497e-b4e1-d5d957371b4a/public_url'>Google, UX Design</a>, <a href='https://academy.claude.com/verify/3ce068020890149f935d7c890d0daab4'>Anthropic, AI Fluency: Framework and foundations</a>, <a href='https://credentials.getdbt.com/2eb99f1f-f863-429b-b759-870943733282#acc.vCgs9qpW'>dbt Labs, dbt Fundamentals</a>
  <br>
 
  ---
